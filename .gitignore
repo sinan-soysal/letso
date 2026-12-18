@@ -1,0 +1,37 @@
+node_modules/
+.next/
+dist/
+turbo/
+.turbo/
+*.tsbuildinfo
+
+.env
+.env.local
+.env.*.local
+.env.production
+
+.DS_Store
+*.log
+
+# Local tracking
+tracking/
+
+# Deployment plan (not committed — run-specific)
+DEPLOYMENT.md
+
+# Supabase generated
+supabase/.branches/
+supabase/.temp/
+deno.lock
+
+# Local Netlify folder
+.netlify
+
+.omo
+
+.stack/
+e2e/test-results/
+e2e/playwright-report/
+
+# Docs site
+apps/docs/.astro/

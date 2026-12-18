@@ -1,0 +1,24 @@
+---
+import { Code } from '@astrojs/starlight/components';
+
+const snippet = `git clone https://github.com/sinan-soysal/letso.git
+cd letso && pnpm install
+pnpm stack:up
+pnpm --filter @repo/db seed
+pnpm dev`;
+---
+
+<div class="selfhost not-content">
+  <div>
+    <h2>Self-host in minutes</h2>
+    <p>
+      You need Node 22, pnpm and Docker. The local stack runs Postgres, Auth, Storage and the API
+      in containers.
+    </p>
+    <p>
+      <a href="/start-here/quick-start/">Quick start →</a><br />
+      <a href="/deploy/overview/">Deploy to production →</a>
+    </p>
+  </div>
+  <Code code={snippet} lang="bash" title="Terminal" />
+</div>

@@ -1,0 +1,43 @@
+{
+  "name": "letso",
+  "private": true,
+  "scripts": {
+    "dev": "turbo dev",
+    "build": "turbo build",
+    "lint": "turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "db:generate": "pnpm --filter @repo/db generate",
+    "db:push": "pnpm --filter @repo/db push",
+    "db:studio": "pnpm --filter @repo/db studio",
+    "deploy:functions": "supabase functions deploy api && supabase functions deploy stripe-webhook && supabase functions deploy booking-reminders && supabase functions deploy ical-sync",
+    "deploy:webhook": "supabase functions deploy stripe-webhook",
+    "stack:up": "bash scripts/stack-up.sh",
+    "stack:down": "supabase stop",
+    "e2e": "pnpm --filter @repo/e2e test",
+    "e2e:screenshots": "SCREENSHOTS=1 pnpm --filter @repo/e2e test"
+  },
+  "devDependencies": {
+    "@hono/zod-validator": "^0.8.0",
+    "@supabase/supabase-js": "^2.108.2",
+    "@upstash/redis": "^1.38.0",
+    "@vitest/coverage-v8": "^4.1.9",
+    "drizzle-orm": "^0.38.4",
+    "hono": "^4.12.26",
+    "ical-generator": "^11.0.0",
+    "node-ical": "^0.26.1",
+    "prettier": "^3.2.0",
+    "prettier-plugin-tailwindcss": "^0.6.0",
+    "resend": "^6.14.0",
+    "rrule": "^2.8.1",
+    "stripe": "^22.2.2",
+    "supabase": "^3.6.0",
+    "turbo": "^2.4.0",
+    "typescript": "^5.4.0",
+    "vitest": "^4.1.9",
+    "zod": "^3.25.76"
+  },
+  "packageManager": "pnpm@10.27.0",
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

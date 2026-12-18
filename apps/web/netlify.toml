@@ -1,0 +1,6 @@
+[build]
+  command = "pnpm --filter @repo/web exec next build"
+  publish = "apps/web/.next"
+
+[build.environment]
+  NODE_VERSION = "22"

@@ -1,0 +1,1 @@
+ALTER TABLE "units" ADD COLUMN "arrival_guide" jsonb DEFAULT '{}'::jsonb;

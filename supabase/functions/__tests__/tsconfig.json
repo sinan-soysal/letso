@@ -1,0 +1,12 @@
+{
+  "extends": "../../../tsconfig.base.json",
+  "compilerOptions": {
+    "allowImportingTsExtensions": true,
+    "paths": {
+      "@repo/db/schema": ["../../../packages/db/src/schema/index.ts"],
+      "@repo/shared-types": ["../../../packages/shared-types/src/index.ts"],
+      "@repo/email-templates": ["../../../packages/email-templates/src/index.ts"]
+    }
+  },
+  "include": ["./**/*.ts", "../**/*.ts"]
+}

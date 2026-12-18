@@ -1,0 +1,18 @@
+{
+  "name": "@repo/e2e",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "lint": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0",
+    "@repo/db": "workspace:*",
+    "@types/node": "^22.20.0",
+    "drizzle-orm": "^0.38.4",
+    "postgres": "^3.4.9",
+    "typescript": "^5.9.3"
+  }
+}

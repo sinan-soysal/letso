@@ -1,0 +1,15 @@
+---
+import { Image } from 'astro:assets';
+import guestProperty from '../../../../docs/screenshots/guest-property.png';
+import guestMobile from '../../../../docs/screenshots/guest-mobile-home.png';
+---
+
+<div class="showcase not-content">
+  <figure class="browser">
+    <div class="chrome"><span></span><span></span><span></span></div>
+    <Image src={guestProperty} alt="Guest property page with a date picker" widths={[720, 1440]} sizes="(max-width: 1000px) 100vw, 1000px" loading="eager" />
+  </figure>
+  <figure class="phone">
+    <Image src={guestMobile} alt="The guest site on a phone" widths={[200, 390]} sizes="220px" />
+  </figure>
+</div>

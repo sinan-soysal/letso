@@ -1,0 +1,83 @@
+---
+title: letso documentation
+description: 'Documentation for letso, open-source direct booking software for holiday rentals: setup, deployment, Stripe Connect, the API and the admin panel.'
+template: splash
+editUrl: false
+lastUpdated: false
+head:
+  - tag: script
+    attrs:
+      type: application/ld+json
+    content: '{"@context":"https://schema.org","@type":"SoftwareApplication","name":"letso","description":"Open-source vacation rental booking software for hosts and property managers: a commission-free direct booking site with Stripe payments, iCal sync with Airbnb, Vrbo and Booking.com, and an admin panel.","applicationCategory":"BusinessApplication","applicationSubCategory":"Vacation rental booking software","operatingSystem":"Web","url":"https://letso-docs.soysal.co","image":"https://letso-docs.soysal.co/og-image.png","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"codeRepository":"https://github.com/sinan-soysal/letso","sameAs":["https://github.com/sinan-soysal/letso"],"author":{"@type":"Person","name":"Sinan Can Soysal"}}'
+hero:
+  title: letso documentation
+  tagline: 'letso is open-source, MIT-licensed direct booking software for holiday rentals: a branded booking site with Stripe payments, iCal sync with Airbnb, Vrbo and Booking.com, and an admin panel. These docs cover running, deploying and extending it.'
+  actions:
+    - text: Quick start
+      link: /start-here/quick-start/
+      icon: right-arrow
+      variant: primary
+    - text: View on GitHub
+      link: https://github.com/sinan-soysal/letso
+      icon: github
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+import Showcase from '../../components/Showcase.astro';
+import HostGallery from '../../components/HostGallery.astro';
+import SelfHost from '../../components/SelfHost.astro';
+
+<Showcase />
+
+## Everything you need to run your vacation rentals
+
+<CardGrid>
+  <Card title="Your brand, your domain" icon="seti:favicon">
+    A booking site with your logo, colours and font, at your own domain. Guests never see another
+    host's listing.
+  </Card>
+  <Card title="Card payments with Stripe" icon="seti:stripe">
+    Guests pay by card at checkout. Stripe Connect pays bookings out to your own Stripe account, and
+    cancelling a paid booking refunds the guest in full.
+  </Card>
+  <Card title="No double bookings" icon="calendar">
+    iCal sync with Airbnb, Vrbo and Booking.com every 15 minutes, an iCal feed for every unit, and
+    booking locks so two guests can't pay for the same dates.
+  </Card>
+  <Card title="Seasonal pricing and fees" icon="star">
+    Nightly prices, date-range pricing rules, minimum and maximum stays, cleaning, extra-guest and
+    pet fees.
+  </Card>
+  <Card title="Admin panel for hosts" icon="laptop">
+    Revenue and occupancy dashboard, bookings, a multi-unit calendar, reviews with replies, and
+    guest data export and anonymisation.
+  </Card>
+  <Card title="Guest emails" icon="email">
+    Booking confirmations, payment failure notices, arrival guides and check-in reminders, sent
+    through Resend.
+  </Card>
+  <Card title="Whole homes or room by room" icon="building">
+    A property can be one villa or a building with many units. Rent the whole place or each room on
+    its own.
+  </Card>
+  <Card title="Open source and multi-tenant" icon="open-book">
+    MIT licensed. One deployment can serve one host or hundreds, each with their own site. Built
+    with Next.js, Supabase and Postgres.
+  </Card>
+</CardGrid>
+
+Read the [introduction](/start-here/introduction/) for the full feature list, or the [tenant guide](/hosts/tenant-guide/) to see how hosts use the admin panel day to day.
+
+## A real admin panel for hosts
+
+Manage every property, booking and price from one place.
+
+<HostGallery />
+
+<SelfHost />
+
+<p class="home-footer">
+  Code under the MIT license. The letso logo and the so mark are © Sinan Can Soysal. ·{' '}
+  <a href="https://buymeacoffee.com/ssoysal">Buy me a coffee</a>
+</p>

@@ -1,0 +1,23 @@
+{
+  "imports": {
+    "hono": "npm:hono",
+    "hono/cors": "npm:hono/cors",
+    "hono/factory": "npm:hono/factory",
+    "@hono/zod-validator": "npm:@hono/zod-validator",
+    "drizzle-orm": "npm:drizzle-orm",
+    "drizzle-orm/postgres-js": "npm:drizzle-orm/postgres-js",
+    "drizzle-orm/pg-core": "npm:drizzle-orm/pg-core",
+    "postgres": "npm:postgres",
+    "stripe": "npm:stripe",
+    "zod": "npm:zod",
+    "ical.js": "npm:ical.js",
+    "ical-generator": "npm:ical-generator",
+    "@upstash/redis": "npm:@upstash/redis",
+    "resend": "npm:resend",
+    "@supabase/supabase-js": "jsr:@supabase/supabase-js@2",
+    "@repo/db/schema": "../../packages/db/src/schema/index.ts",
+    "@repo/shared-types": "../../packages/shared-types/src/index.ts",
+    "@repo/email-templates": "../../packages/email-templates/src/index.ts",
+    "@repo/db/sample": "../../packages/db/src/sample/index.ts"
+  }
+}

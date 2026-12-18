@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import dashboard from '../../../../docs/screenshots/admin-dashboard.png';
+import calendar from '../../../../docs/screenshots/admin-calendar.png';
+import bookings from '../../../../docs/screenshots/admin-bookings.png';
+import pricing from '../../../../docs/screenshots/admin-pricing.png';
+
+const shots = [
+  { src: dashboard, alt: 'Admin dashboard', caption: 'Revenue and occupancy at a glance' },
+  { src: calendar, alt: 'Admin calendar', caption: 'Every unit on one calendar' },
+  { src: bookings, alt: 'Admin bookings list', caption: 'Bookings, payments and refunds' },
+  { src: pricing, alt: 'Pricing rules', caption: 'Seasonal pricing rules' },
+];
+---
+
+<div class="shots not-content">
+  {
+    shots.map((shot) => (
+      <figure>
+        <Image src={shot.src} alt={shot.alt} widths={[540, 1080]} sizes="(max-width: 700px) 100vw, 540px" />
+        <figcaption>{shot.caption}</figcaption>
+      </figure>
+    ))
+  }
+</div>

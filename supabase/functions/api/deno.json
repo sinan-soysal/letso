@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "jsx": "precompile",
+    "jsxImportSource": "npm:react",
+    "lib": ["deno.window", "deno.ns"]
+  },
+  "imports": {
+    "hono": "npm:hono",
+    "hono/cors": "npm:hono/cors",
+    "hono/factory": "npm:hono/factory",
+    "@hono/zod-validator": "npm:@hono/zod-validator",
+    "drizzle-orm": "npm:drizzle-orm",
+    "drizzle-orm/postgres-js": "npm:drizzle-orm/postgres-js",
+    "drizzle-orm/pg-core": "npm:drizzle-orm/pg-core",
+    "stripe": "npm:stripe",
+    "zod": "npm:zod",
+    "postgres": "npm:postgres",
+    "@upstash/redis": "npm:@upstash/redis",
+    "ical-generator": "npm:ical-generator",
+    "@supabase/supabase-js": "jsr:@supabase/supabase-js@2",
+    "@repo/db/schema": "../../../packages/db/src/schema/index.ts",
+    "@repo/shared-types": "../../../packages/shared-types/src/index.ts",
+    "@repo/email-templates": "../../../packages/email-templates/src/index.ts",
+    "react": "npm:react",
+    "@repo/db/sample": "../../../packages/db/src/sample/index.ts"
+  }
+}

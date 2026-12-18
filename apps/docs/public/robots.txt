@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://letso-docs.soysal.co/sitemap-index.xml
